@@ -11,4 +11,4 @@ public class Actor {
     public String getRole() {
         return role;
     }
-}
+} //
